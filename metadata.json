@@ -1,0 +1,6 @@
+{
+  "name": "Workgrid",
+  "description": "Collaborative workflow tracker combining spreadsheet grids, Kanban boards, and project timelines with instant workspace sharing and CSV/Sheets export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
